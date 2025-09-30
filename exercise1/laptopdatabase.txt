@@ -1,0 +1,16 @@
+-- Create laptops table
+CREATE TABLE laptops (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    brand VARCHAR(100),
+    model VARCHAR(100),
+    processor VARCHAR(100),
+    ram VARCHAR(50),
+    storage VARCHAR(100),
+    price DECIMAL(10,2)
+);
+
+-- Insert sample data
+INSERT INTO laptops (brand, model, processor, ram, storage, price) VALUES
+('Dell', 'Inspiron 15', 'Intel i5', '8GB', '256GB SSD', 699.99),
+('HP', 'Pavilion 14', 'Intel i7', '16GB', '512GB SSD', 899.99),
+('Lenovo', 'ThinkPad E14', 'AMD Ryzen 5', '8GB', '1TB HDD', 749.00);
